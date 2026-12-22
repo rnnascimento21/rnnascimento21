@@ -10,8 +10,7 @@
 
 <div align="center">
   <img src="banner.gif..gif" width="100%" alt="Late sleep, pixel art de Kirokaze" />
-  <p>Arte: <a href="https://www.deviantart.com/kirokaze/art/Late-sleep-973907054"></p>
-</div>
+ 
 
 ---
 
