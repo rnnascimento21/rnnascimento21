@@ -9,7 +9,7 @@
 </p>
 
 <div align="center">
-  <img src="banner.gif..gif" width="100%" alt="Late sleep, pixel art de Kirokaze" />
+  <img src="Noite Neon_ Homem, Cão e Código" width="100%" alt="Late sleep, pixel art de Kirokaze" />
  
 
 ---
