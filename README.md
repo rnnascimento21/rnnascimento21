@@ -3,12 +3,17 @@
 Desenvolvedor Full Stack em formação, atualmente aplicando conhecimentos práticos em um ambiente real.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Renan%20Nascimento&fontSize=40&fontColor=ffffff&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Renan%20Nascimento&fontSize=40&fontColor=ffffff&animation=fadeIn" alt="Renan Nascimento" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=00F7FF&size=30&center=true&vCenter=true&width=800&lines=Desenvolvedor+Full+Stack;Apaixonado+por+Tecnologia;Bem-vindo+ao+meu+GitHub!">
+  <img src="https://readme-typing-svg.demolab.com?color=00F7FF&size=30&center=true&vCenter=true&width=800&lines=Ol%C3%A1!+👋;Desenvolvedor+Full+Stack+em+forma%C3%A7%C3%A3o;Bem-vindo+ao+meu+GitHub!" alt="Boas-vindas" />
 </p>
+
+<div align="center">
+  <img src="banner.gif" width="100%" alt="Late sleep, pixel art de Kirokaze" />
+  <p>Arte: <a href="https://www.deviantart.com/kirokaze/art/Late-sleep-973907054">Late sleep, por Kirokaze</a></p>
+</div>
 
 ---
 
