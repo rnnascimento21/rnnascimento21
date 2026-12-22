@@ -7,7 +7,7 @@ Desenvolvedor Full Stack em formação, atualmente aplicando conhecimentos prát
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?color=00F7FF&size=30&center=true&vCenter=true&width=800&lines=Ol%C3%A1!+👋;Desenvolvedor+Full+Stack+em+forma%C3%A7%C3%A3o;Bem-vindo+ao+meu+GitHub!" alt="Boas-vindas" />
+  <img src="https://readme-typing-svg.demolab.com?color=00F7FF&size=30&center=true&vCenter=true&width=800&lines=Desenvolvedor+Full+Stack;Bem-vindo+ao+meu+GitHub!" alt="Boas-vindas" />
 </p>
 
 <div align="center">
@@ -29,7 +29,7 @@ Desenvolvedor Full Stack em formação, atualmente aplicando conhecimentos prát
 ## 💻 Tecnologias & Ferramentas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express,python,mysql,postgres,git,github,vscode,vercel&theme=dark">
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express,python,mysql,postgres,git,github,vscode,vercel&theme=dark" alt="Tecnologias" />
 </p>
 
 ---
@@ -38,18 +38,9 @@ Desenvolvedor Full Stack em formação, atualmente aplicando conhecimentos prát
 
 <p align="center">
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/rnnascimento21/rnnascimento21/output/pacman-contribution-graph-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/rnnascimento21/rnnascimento21/output/pacman-contribution-graph.svg"
-    />
-    <img
-      src="https://raw.githubusercontent.com/rnnascimento21/rnnascimento21/output/pacman-contribution-graph.svg"
-      alt="Pac-Man Contribution Graph"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rnnascimento21/rnnascimento21/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rnnascimento21/rnnascimento21/output/pacman-contribution-graph.svg" />
+    <img src="https://raw.githubusercontent.com/rnnascimento21/rnnascimento21/output/pacman-contribution-graph.svg" alt="Pac-Man Contribution Graph" />
   </picture>
 </p>
 
@@ -58,18 +49,12 @@ Desenvolvedor Full Stack em formação, atualmente aplicando conhecimentos prát
 ## 📊 Estatísticas
 
 <div align="center">
-  <img
-    height="180"
-    src="https://github-readme-streak-stats.herokuapp.com/?user=rnnascimento21&theme=dark&hide_border=true"
-    alt="GitHub Streak"
-  />
-  <img
-    height="180"
-    src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=rnnascimento21&layout=compact&theme=dark&hide_border=true"
-    alt="Linguagens mais usadas"
-  />
+  <img height="180" src="https://streak-stats.demolab.com/?user=rnnascimento21&theme=dark&hide_border=true" alt="GitHub Streak" />
+  <img height="180" src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=rnnascimento21&layout=compact&theme=dark&hide_border=true" alt="Linguagens mais usadas" />
 </div>
+
 ---
+
 ## 📌 Projetos em Destaque
 
 - 🛒 **UrbanMarket:** Projeto de e-commerce completo
@@ -85,5 +70,5 @@ Desenvolvedor Full Stack em formação, atualmente aplicando conhecimentos prát
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" alt="Rodapé" />
 </p>
