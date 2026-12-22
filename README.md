@@ -56,6 +56,8 @@
 
 - 🛒 **UrbanMarket:** Projeto de e-commerce completo
 - 🌱 **SustentaTech:** Projeto de sustentabilidade completo
+- 📱 **Listô:** Aplicativo mobile de listas compartilhadas
+- 🥷 **Ninja Dev:** Jogo desenvolvido em Python
 
 ---
 
