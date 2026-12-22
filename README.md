@@ -1,5 +1,3 @@
-
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Renan%20Nascimento&fontSize=40&fontColor=ffffff&animation=fadeIn" alt="Renan Nascimento" />
 </p>
@@ -9,8 +7,8 @@
 </p>
 
 <div align="center">
-  <img src="Noite Neon_ Homem, Cão e Código" width="100%" alt="Late sleep, pixel art de Kirokaze" />
- 
+  <img src="Noite%20Neon_%20Homem%2C%20C%C3%A3o%20e%20C%C3%B3digo.gif" width="100%" alt="Noite Neon, Homem, Cão e Código" />
+</div>
 
 ---
 
