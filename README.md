@@ -1,6 +1,4 @@
-# 👋 Olá, me chamo Renan Nascimento
 
-Desenvolvedor Full Stack em formação, atualmente aplicando conhecimentos práticos em um ambiente real.
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Renan%20Nascimento&fontSize=40&fontColor=ffffff&animation=fadeIn" alt="Renan Nascimento" />
