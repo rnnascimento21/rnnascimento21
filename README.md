@@ -7,7 +7,7 @@
 </p>
 
 <div align="center">
-  <img src="noite_neon_v3.gif" width="100%" alt="Noite Neon, Homem, Cão e Código" />
+  <img src="Noite%20Neon_%20Homem%2C%20C%C3%A3o%20e%20C%C3%B3digo.gif" width="100%" alt="Noite Neon, Homem, Cão e Código" />
 </div>
 ---
 
